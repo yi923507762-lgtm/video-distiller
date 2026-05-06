@@ -1,0 +1,27 @@
+# Personal config (contains blogger URLs, vault paths)
+config.json
+
+# Claude skill descriptor (not part of standalone repo)
+SKILL.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Video cache
+videos/
+*.mp4
+*.mkv
+*.webm
+*.flv
+*_meta.json
+*_transcript.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/

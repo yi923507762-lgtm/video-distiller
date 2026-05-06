@@ -1,0 +1,10 @@
+{
+  "bloggers": [
+    {"name": "ExampleBlogger", "url": "https://www.douyin.com/user/MS4wLjAB...", "platform": "douyin"}
+  ],
+  "whisper_model": "mlx-community/whisper-small-mlx",
+  "vault_path": "/path/to/your/obsidian/vault",
+  "output_dir": "raw/transcripts",
+  "keep_videos": false,
+  "max_videos_per_run": 50
+}
